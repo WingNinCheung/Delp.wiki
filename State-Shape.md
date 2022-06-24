@@ -1,3 +1,5 @@
+```
+
 store = {
     session: {},
     businessDetail: {
@@ -21,3 +23,4 @@ store = {
         optionalOrderedList: []
     }
 }
+```
