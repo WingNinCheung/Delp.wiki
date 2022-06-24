@@ -7,6 +7,7 @@
 
 ### 2. Businesses
 
+* Users can view all of businesses on Delp
 * Users can add their business to Delp and appear at the top of the restaurants list.
 * Users can edit their business information that the business creates.
 * Users can delete their businesses from Delp.
