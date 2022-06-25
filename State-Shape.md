@@ -2,25 +2,27 @@
 
 store = {
     session: {},
-    businessDetail: {
+    business: {
         businessId: {
                 businessData,
-                user: {userData for business owner},
-                reviews: {
-                    reviewId: {
-                            reviewData,
-                            user: {userData of author}
-                    },
-                    optionalOrderedList: []
+                user: { (The owner of the business)
+                      id,
+                      username
                 }
         }
     },
-    allBusinesses: {
-        businessId: {
-            businessData,
-            user: {userData for business owner}
-        },
-        optionalOrderedList: []
+
+    review: {
+       reviewId: {
+                reviewData,
+                user: { (userData for that review)
+                      id,
+                      username
+                }
+                business: { (The business data for that review)
+                      businessData
+                }
+        }
     }
 }
 ```
