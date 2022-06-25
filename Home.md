@@ -7,5 +7,5 @@ Schema of the PostgresQL database
 ## [Feature List](https://github.com/WingNinCheung/Delp/wiki/Feature-List)
 List of features 
 
-## [Redux State Shape](https://github.com/WingNinCheung/Delp/wiki/State-Shape)
+## [Redux State Shape](https://github.com/WingNinCheung/Delp/wiki/Dedux-State-Shape)
 State Shape
