@@ -2,7 +2,7 @@
 
 - To get all the businesses with their associated owners
 
-  - GET /api/businesses
+  - GET /api/business
 
 - To create a business 
 
