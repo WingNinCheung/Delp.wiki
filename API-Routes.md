@@ -7,3 +7,7 @@
 - To create a business 
 
   - POST /api/business
+
+- To edit a particular business information by its owner
+
+  - PUT /api/business
