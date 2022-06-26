@@ -10,4 +10,4 @@
 
 - To edit a particular business information by its owner
 
-  - PUT /api/business
+  - PUT /api/business/:id
