@@ -8,6 +8,10 @@
 
   - POST /api/business
 
-- To edit a particular business information by its owner
+- To edit a particular business information 
 
   - PUT /api/business/:id
+
+- To delete a particular business from the site 
+
+  - DELETE /api/business/:id
