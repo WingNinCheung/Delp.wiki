@@ -20,4 +20,4 @@
 
 - To get all the reviews with their associated users & businesses
 
-  - GET /api/review
+  - GET /api/business/:id/review
