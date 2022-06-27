@@ -15,3 +15,9 @@
 - To delete a particular business from the site 
 
   - DELETE /api/business/:id
+
+## Reviews
+
+- To get all the reviews with their associated users & businesses
+
+  - GET /api/review
