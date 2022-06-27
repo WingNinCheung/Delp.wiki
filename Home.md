@@ -9,3 +9,6 @@ List of features
 
 ## [Redux State Shape](https://github.com/WingNinCheung/Delp/wiki/Dedux-State-Shape)
 State Shape
+
+## [API Routes](https://github.com/WingNinCheung/Delp/wiki/API-Routes)
+Backend API Routes
