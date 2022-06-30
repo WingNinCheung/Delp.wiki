@@ -1,3 +1,3 @@
 
-![Delp](https://user-images.githubusercontent.com/96600317/175699440-297d87d7-d4b5-480e-9d11-2e1ba6fb8182.png)
+![Delp](https://user-images.githubusercontent.com/96600317/176738168-8850640e-80c2-449d-9bce-3dedf171fb84.png)
 
