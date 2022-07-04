@@ -19,5 +19,15 @@
 ## Reviews
 
 - To get all the reviews with their associated users & businesses
+- To get all the reviews (no filtering)
 
   - GET /api/reviews/:id
+  - GET /api/reviews
+
+- To post a review
+
+  - POST /api/reviews/:id
+
+- To delete a review
+
+  - DELETE / api/reviews/:id
