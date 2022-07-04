@@ -19,9 +19,10 @@
 ## Reviews
 
 - To get all the reviews with their associated users & businesses
+  - GET /api/reviews/:id
+
 - To get all the reviews (no filtering)
 
-  - GET /api/reviews/:id
   - GET /api/reviews
 
 - To post a review
